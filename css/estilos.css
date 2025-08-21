@@ -1,0 +1,189 @@
+*::after,
+*::before,
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+ font-family: 'roboto',sans-serif;
+ margin: 0;
+}
+
+
+h1{font-size: 3.5rem;}
+h2{font-size: 2.7rem;}
+h3{font-size: 2rem;}
+p{font-size: 1,25em;}
+ul{list-style: none;}
+li{font-size: 1.25em;}
+
+button{
+    font-size: 1,25em;
+    font-size: bold;
+    padding: 10px 30px;
+    border-radius: 5px;/*bordes redondeados a 5 pixeles*/
+    border: 2px solid rgba(10, 9, 9, 0.3);
+    box-shadow: 2px 2px 30px rgba(7, 0, 0, 0.5);
+    color: white;
+    background-color:red;
+}
+button:hover{
+    background-color: rgba(58, 2, 2, 0.5);
+}
+.container{
+    max-width: 1400px;
+    margin: auto;
+}
+.color-acento{
+    color: red;
+}
+header{
+    background-color: rgba(241, 224, 200, 0.984);
+    
+}
+header .container nav{
+    display: flex;
+    align-items: flex-end;
+
+    
+    
+}
+a {
+  display: inline-block; /* Permite ponerlos uno al lado del otro */
+  margin: 10px;           /* Espacio entre ellos */
+  padding: 10px 15px;    /* Área clickeable más grande */
+  background: red; /* Color de fondo */
+  text-decoration: none; /* Quitar subrayado */
+  color: white;          /* Color del texto */
+  display: flex;
+}
+head a{
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+header a:hover{
+    color: rgb(5, 5, 5);
+    
+}
+#hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 90vb;
+    background-image:
+     linear-gradient(0deg,rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+     url("../img/imagen\ completa.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center center;
+
+}
+#hero h1{
+    color: #fff;
+}
+
+#final h2{
+    font-size: 9vw;
+}
+
+img{
+    max-width: 100%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+padding: 30px o 40px 0;
+}
+/* segundo tema*/
+
+.container-items{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.item{
+    border-radius: 10px;
+
+}
+.item:hover{
+    box-shadow: 0 10px 20px rgba(0,0,0, 0.20);
+}
+h2{
+    text-align: center;
+    
+}
+.item img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    transition: all .5s;
+}
+.item figure{
+    overflow: hidden;
+
+}
+.item:hover img{
+    transform: scale(1.2);
+}
+.info-product{
+    padding: 10px 60px;
+    line-height: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+
+}
+.price{
+    font-size: 18px;
+    font-weight: 900;  
+}
+.info-product button{
+    
+    border: none;
+    background: none;
+    background-color: black;
+    color: #fff;
+    padding: 15px 10px;
+    cursor: pointer;
+}
+#contactos .container{
+    text-align: center;
+    padding: 150px 12px;
+}
+#contactos li{
+    margin: 30px 0px;
+    font-weight: bold;
+}
+@media (min-width: 729px){
+    header{
+        position: fixed;
+        width: 100%;
+    }
+    header .conteiner{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    header nav{
+        flex-direction: row;
+        padding-bottom: 0;
+        padding-right: 20px;
+    }
+}
+
+p{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+
+}
